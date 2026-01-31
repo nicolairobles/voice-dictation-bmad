@@ -1,0 +1,25 @@
+{
+  "name": "voice-dictation-bmad",
+  "version": "0.1.0",
+  "description": "Voice dictation app for macOS — global hotkey to speak and have text injected at cursor",
+  "private": true,
+  "scripts": {
+    "bmad:install": "npx bmad-method install",
+    "bmad:install:defaults": "node scripts/install-bmad-defaults.js",
+    "bmad:help": "npx bmad-method help",
+    "bmad:status": "npx bmad-method status"
+  },
+  "devDependencies": {
+    "bmad-method": "^6.0.0-Beta.4"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "voice-dictation",
+    "speech-to-text",
+    "macos",
+    "accessibility"
+  ],
+  "license": "MIT"
+}

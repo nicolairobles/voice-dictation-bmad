@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# BMad (generated during install)
+_bmad/
+
+# Build output
+dist/
+build/
+*.app
+
+# macOS
+.DS_Store
+*.dmg
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Env / secrets
+.env
+.env.local
+*.pem
+
+# Logs
+*.log
+npm-debug.log*
